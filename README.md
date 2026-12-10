@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/jake-ryan-s-resume-template?ref=github)
 
-![Jake Ryan's Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fa4c-1503-73aa-9639-f1b49277a103/1796353259893.webp)
+![Jake Ryan's Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fa4c-1503-73aa-9639-f1b49277a103/1796353259893.webp)
 
 [Download the sample PDF](jake-ryan-s-resume-template.pdf)
 
